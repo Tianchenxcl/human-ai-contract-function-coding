@@ -1,0 +1,47 @@
+Non-Commercial Academic Research License
+
+Copyright (c) 2026 Chenglong Xu, Yu Wang, Xueqing Zhang, and Fuhao Zu.
+All rights reserved.
+
+1. Scope
+This license governs the public materials in this repository, including source code,
+prompt templates, the Contract Function Codebook, aggregate experimental results,
+and manuscript figures (collectively, the "Materials"). Confidential construction
+contract texts and sentence-level corpora are not distributed under this license.
+
+2. Permitted Non-Commercial Academic and Research Use
+Permission is hereby granted, free of charge, to any researcher, academic institution,
+or individual to use, copy, modify, reproduce, and redistribute the Materials solely
+for non-commercial academic, educational, or scientific research purposes, subject to
+the following conditions:
+
+  (a) Attribution and Citation: Any publication, presentation, derived software, or
+      research output using or adapting the Materials must give appropriate credit by
+      citing the accompanying manuscript:
+      "A Human–AI Collaborative Multi-Agent System for Contractual Function Coding
+      and Analysis in Construction Contracts" (Chenglong Xu, Yu Wang, Xueqing Zhang,
+      and Fuhao Zu) and linking to this repository.
+
+  (b) Notice Preservation: The above copyright notice and this license text must be
+      retained in all copies or substantial portions of the Materials.
+
+  (c) Non-Commercial Materials (Codebook, Results, and Figures): Documentation,
+      the Contract Function Codebook, aggregate tables, and figures are also made
+      available under terms consistent with the Creative Commons Attribution-
+      NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+3. Commercial Use Requires Prior Written Authorization
+No license is granted for any commercial purpose. Any commercial use, including but
+not limited to commercial software or service integration, paid consulting, commercial
+redistribution, or enterprise production deployment, requires prior written approval
+and a separate commercial license from the authors.
+
+For commercial licensing inquiries or research data-access requests, please contact:
+cxucg@connect.ust.hk
+
+4. Disclaimer of Warranty and Limitation of Liability
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR
+IN CONNECTION WITH THE MATERIALS OR THE USE OR OTHER DEALINGS IN THE MATERIALS.

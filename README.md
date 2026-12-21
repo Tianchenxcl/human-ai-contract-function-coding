@@ -168,6 +168,7 @@ results/
   exp3_real_contracts/                       Tables 7–9, anonymized section-level profiles (Cases 1–4)
 figures/                                     Manuscript Figures 1–10 (600 DPI plots & diagrams)
 FIGURES.md                                   Figure-by-figure guide and source mapping
+LICENSE                                      Non-Commercial Academic Research License
 requirements.txt                             Python dependencies
 ```
 
@@ -214,6 +215,13 @@ This repository publicly releases all source code, prompt templates, the frozen 
 **Because the underlying construction contracts are subject to confidentiality restrictions, raw contract texts, sentence-level annotations, contract case database records, expert review workbooks containing clause text, fine-tuned model weights, and sentence-level API logs cannot be made publicly available.**
 
 Researchers who wish to obtain access to the contract data for academic research purposes may contact the corresponding author/maintainer at **cxucg@connect.ust.hk** to request research permission.
+
+## License
+
+All released code, prompt templates, the frozen Contract Function Codebook, aggregate results, and figures are released under the [Non-Commercial Academic Research License](LICENSE) (consistent with CC BY-NC 4.0 for non-code materials):
+
+- **Academic and non-commercial research use:** Free to use, adapt, and cite for academic and non-commercial research purposes with proper attribution to the accompanying manuscript.
+- **Commercial use:** Any commercial use or deployment requires prior written authorization from the authors. Please contact **cxucg@connect.ust.hk** for commercial licensing inquiries.
 
 ## Citation and contact
 
