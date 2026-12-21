@@ -1,0 +1,11 @@
+predicted_id,predicted_class,true_id,true_class,oof_error_count,predicted_row_total,directional_misclassification_rate_pct
+3,Positional power,4,Rights entitlement,67,446,15.02
+5,Obligations,1,Task descriptions,320,2779,11.51
+1,Task descriptions,5,Obligations,274,2552,10.74
+6,Penalties,4,Rights entitlement,117,1129,10.36
+4,Rights entitlement,3,Positional power,82,983,8.34
+9,Environmental changes,0,Interpretations,41,509,8.06
+6,Penalties,5,Obligations,90,1129,7.97
+2,Communication,1,Task descriptions,69,869,7.94
+10,Task changes,0,Interpretations,23,290,7.93
+10,Task changes,1,Task descriptions,22,290,7.59

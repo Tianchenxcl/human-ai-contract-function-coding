@@ -1,0 +1,10 @@
+variant_id,system_variant,blind_test_n,auto_acceptance_coverage_pct,auto_acceptance_accuracy_pct,auto_acceptance_cohens_kappa_pct,auto_accepted_errors_n,agent1_auto_acceptance_accuracy_pct,agent2_auto_acceptance_accuracy_pct,error_interception_rate_pct,assisted_review_candidate_hit_rate_pct,plm_error_candidate_hit_rate_pct,independent_expert_coding_rate_pct
+B1,Fine-tuned PLM (DeBERTa-v3-base),2844,100.0,77.04,72.34,653,,,0.0,,,0.0
+B2,Direct LLM Coding (with Codebook),2844,100.0,58.54,51.55,1179,,,0.0,,,0.0
+B3,Same-Coverage Probability Threshold,2844,45.39,87.84,80.84,157,,,75.96,,,0.0
+Full,Multi-Agent System (tau = 7.5%),2844,45.39,92.02,89.7,103,92.29,90.43,84.23,91.67,76.06,2.25
+A1,w/o Probability Calibration,2844,53.06,89.07,86.47,165,89.0,89.66,74.73,91.65,76.74,1.9
+A2,w/o Codebook,2844,51.34,88.08,85.22,174,88.21,85.51,73.35,88.38,66.32,0.25
+A3,w/o Historical Confusion & Directional Error Retrieval,2844,48.38,90.7,88.26,128,90.92,89.2,80.4,91.7,76.52,2.5
+A4,w/o Top-5 Similar Cases,2844,46.31,91.12,88.75,117,92.29,85.05,82.08,85.74,68.52,9.07
+S1,Threshold tau = 10.0%,2844,46.34,91.81,89.52,108,92.04,90.43,83.46,91.52,75.83,2.22

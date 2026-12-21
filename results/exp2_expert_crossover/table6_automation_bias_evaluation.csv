@@ -1,0 +1,3 @@
+candidate_coverage,sample_size_n,assisted_review_accuracy_pct,manual_coding_accuracy_pct,accuracy_gain_pp,mean_time_s,sd_time_s,median_time_s,key_finding
+Candidate hit (ground-truth label within candidates),292,99.66,88.01,11.64,31.27,6.08,29.66,Zero errant overrides of correct recommendations
+Candidate miss (ground-truth label outside candidates),28,78.57,60.71,17.86,32.77,6.31,31.14,78.57% independent correction; 21.43% residual bias (1.88% of all 320 assisted judgments)

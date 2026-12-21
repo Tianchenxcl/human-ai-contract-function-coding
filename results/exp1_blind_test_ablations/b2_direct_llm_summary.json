@@ -1,0 +1,23 @@
+{
+  "experiment": "b2_llm_direct",
+  "requested_rows": 2844,
+  "decided_rows": 2844,
+  "error_rows": 0,
+  "fallback_h_rows": 0,
+  "baseline_deberta_acc": 0.7703938115330521,
+  "baseline_deberta_kappa": 0.7234422955785186,
+  "a_count": 2844,
+  "a_coverage": 1.0,
+  "a_accuracy": 0.5854430379746836,
+  "a_kappa": 0.5154606177253003,
+  "a_errors": 1179,
+  "macro_f1": 0.5328848405299392,
+  "g_count": 0,
+  "h_count": 0,
+  "gh_error_interception": 0.0,
+  "hitl_ceiling_acc": 0.5854430379746836,
+  "hitl_ceiling_kappa": 0.5154606177253003,
+  "cache_hits": 2843,
+  "live_api_calls": 1,
+  "manuscript_label": "B2: Direct LLM Coding (with Codebook)"
+}

@@ -1,0 +1,12 @@
+label_id,functional_subclass,contractual_function,case1_qatar_port_pp,case2_srilanka_port_pp,case3_power_plant_pp,case4_peru_infra_pp
+0,Interpretations,Coordination,-7.32,-9.06,-6.7,-2.75
+1,Task descriptions,Coordination,-5.19,-0.15,2.13,-1.14
+2,Communication,Coordination,4.26,6.08,5.74,-0.02
+3,Positional power,Coordination,-0.6,0.27,0.93,-0.64
+4,Rights entitlement,Control,0.49,-0.62,-4.47,0.28
+5,Obligations,Control,8.65,2.92,4.47,6.55
+6,Penalties,Control,1.14,0.83,1.63,-1.79
+7,Behavior restrictions,Control,0.68,1.57,-1.24,0.37
+8,Adjudication,Control,-0.44,2.05,-0.69,-0.09
+9,Environmental changes,Adaptation,-2.89,-4.25,-1.89,-2.68
+10,Task changes,Adaptation,1.22,0.37,0.09,1.9

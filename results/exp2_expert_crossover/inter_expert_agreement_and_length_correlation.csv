@@ -1,0 +1,4 @@
+metric_group,subject,manual_coding,human_ai_collaboration,change
+Inter-expert Cohen's Kappa (%),Experts 1 & 3 (shared sentences),74.38,89.43,+15.05 pp
+Inter-expert Cohen's Kappa (%),Experts 2 & 4 (shared sentences),71.63,86.95,+15.32 pp
+Length-time Pearson correlation (r),Sentence word count vs. coding time (assisted review),0.7,0.324,-0.376

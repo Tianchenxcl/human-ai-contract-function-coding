@@ -1,0 +1,12 @@
+predicted_id,predicted_class,Interpretations,Task descriptions,Communication,Positional power,Rights entitlement,Obligations,Penalties,Behavior restrictions,Adjudication,Environmental changes,Task changes,predicted_total
+0,Interpretations,3432,142,48,15,45,159,58,17,15,56,29,4016
+1,Task descriptions,139,1949,77,11,21,274,20,10,4,25,22,2552
+2,Communication,50,69,664,15,6,20,15,3,3,18,6,869
+3,Positional power,6,9,13,307,67,12,8,9,6,2,7,446
+4,Rights entitlement,49,16,6,82,631,71,68,25,7,17,11,983
+5,Obligations,162,320,15,9,69,2011,115,35,11,25,7,2779
+6,Penalties,82,18,10,16,117,90,756,24,2,8,6,1129
+7,Behavior restrictions,29,5,2,7,24,23,14,374,1,9,9,497
+8,Adjudication,11,6,1,8,6,8,3,4,105,0,0,152
+9,Environmental changes,41,22,4,2,20,23,4,4,0,381,8,509
+10,Task changes,23,22,8,7,21,8,5,2,0,18,176,290

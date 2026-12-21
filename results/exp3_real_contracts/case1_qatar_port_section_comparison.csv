@@ -1,0 +1,21 @@
+section_no,section_title,actual_sentences,standard_sentences,sentence_count_diff,modified_sentences,modified_rate_pct,dominant_function,top_subclass,actual_coordination_pct,actual_control_pct,actual_adaptation_pct,standard_coordination_pct,standard_control_pct,standard_adaptation_pct,delta_coordination_pp,delta_control_pp,delta_adaptation_pp,js_divergence_11class,auto_acceptance_n,assisted_review_n,independent_coding_n
+1,Section 1: General Provisions,176,119,57,70,39.77,Coordination,Interpretations,70.45,27.84,1.7,85.71,14.29,0.0,-15.26,13.56,1.7,0.034436,123,53,0
+2,Section 2: The Employer,21,20,1,5,23.81,Coordination,Task descriptions,61.9,38.1,0.0,70.0,30.0,0.0,-8.1,8.1,0.0,0.083618,10,11,0
+3,Section 3: The Engineer / Employer's Administration,41,31,10,12,29.27,Coordination,Positional power,60.98,34.15,4.88,70.97,29.03,0.0,-9.99,5.11,4.88,0.107299,19,22,0
+4,Section 4: The Contractor,197,132,65,105,53.3,Control,Obligations,38.58,60.91,0.51,55.3,34.85,9.85,-16.72,26.07,-9.34,0.126948,103,94,0
+5,Section 5: Nominated Subcontractors / Design,10,10,0,0,0.0,Coordination,Interpretations,60.0,40.0,0.0,70.0,30.0,0.0,-10.0,10.0,0.0,0.124511,5,4,1
+6,Section 6: Staff and Labour,37,25,12,12,32.43,Coordination,Task descriptions,48.65,48.65,2.7,52.0,48.0,0.0,-3.35,0.65,2.7,0.066989,21,16,0
+7,"Section 7: Plant, Materials and Workmanship",37,32,5,5,13.51,Control,Task descriptions,43.24,54.05,2.7,50.0,50.0,0.0,-6.76,4.05,2.7,0.059405,24,13,0
+8,"Section 8: Commencement, Delays and Suspension",41,37,4,11,26.83,Coordination,Task descriptions,51.22,43.9,4.88,51.35,45.95,2.7,-0.13,-2.04,2.18,0.042691,26,15,0
+9,Section 9: Tests on Completion,16,16,0,0,0.0,Coordination,Penalties,56.25,43.75,0.0,43.75,56.25,0.0,12.5,-12.5,0.0,0.042924,8,8,0
+10,Section 10: Employer's Taking Over,25,25,0,0,0.0,Coordination,Task descriptions,72.0,28.0,0.0,72.0,28.0,0.0,0.0,0.0,0.0,0.023201,13,12,0
+11,Section 11: Defects Liability,38,32,6,10,26.32,Control,Penalties,36.84,63.16,0.0,43.75,56.25,0.0,-6.91,6.91,0.0,0.068262,16,22,0
+12,Section 12: Measurement & Evaluation / Tests after Completion,7,22,-15,2,28.57,Coordination,Task changes,57.14,0.0,42.86,86.36,13.64,0.0,-29.22,-13.64,42.86,0.314766,2,5,0
+13,Section 13: Variations and Adjustments,41,57,-16,18,43.9,Adaptation,Task changes,39.02,19.51,41.46,33.33,8.77,57.89,5.69,10.74,-16.43,0.245355,17,23,1
+14,Section 14: Contract Price and Payment,89,87,2,25,28.09,Coordination,Interpretations,69.66,29.21,1.12,73.56,26.44,0.0,-3.9,2.78,1.12,0.052543,44,44,1
+15,Section 15: Termination by Employer,21,21,0,1,4.76,Control,Rights entitlement,19.05,80.95,0.0,19.05,80.95,0.0,0.0,0.0,0.0,0.011356,10,11,0
+16,Section 16: Suspension and Termination by Contractor,11,11,0,0,0.0,Control,Rights entitlement,27.27,72.73,0.0,9.09,90.91,0.0,18.18,-18.18,0.0,0.100309,4,7,0
+17,Section 17: Risk and Responsibility,26,24,2,5,19.23,Control,Obligations,19.23,80.77,0.0,20.83,79.17,0.0,-1.6,1.6,0.0,0.030421,17,9,0
+18,Section 18: Insurance,60,38,22,23,38.33,Control,Obligations,28.33,71.67,0.0,47.37,52.63,0.0,-19.04,19.04,0.0,0.093138,34,26,0
+19,Section 19: Force Majeure,22,19,3,6,27.27,Adaptation,Environmental changes,31.82,13.64,54.55,10.53,5.26,84.21,21.29,8.37,-29.66,0.231565,8,14,0
+20,"Section 20: Claims, Disputes and Arbitration",69,65,4,54,78.26,Coordination,Environmental changes,39.13,37.68,23.19,63.08,36.92,0.0,-23.95,0.76,23.19,0.231153,27,31,11

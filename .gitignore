@@ -1,0 +1,16 @@
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Environment variables and API keys
+.env
+*.key
+
+# Private contract corpora, annotations, and model checkpoints (never commit)
+*.xlsx.bak
+private_data/
+raw_contracts/
+checkpoints/

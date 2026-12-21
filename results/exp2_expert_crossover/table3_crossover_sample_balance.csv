@@ -1,0 +1,10 @@
+sample_group,handling_category,sentences_n,mean_word_count,mean_calibrated_probability,fine_tuned_plm_accuracy_pct,candidate_hit_rate_pct
+Assisted Review Group 1,Assisted expert review,80,40.67,0.7406,65.0,91.25
+Assisted Review Group 2,Assisted expert review,80,40.78,0.7391,65.0,91.25
+All Assisted Expert Review,Assisted expert review,1489,,,65.21,91.67
+Independent Coding Group 1,Independent expert coding,20,16.05,0.7379,50.0,
+Independent Coding Group 2,Independent expert coding,20,17.0,0.7609,50.0,
+All Independent Expert Coding,Independent expert coding,64,,,50.0,
+Auto-Acceptance Group 1,Auto-acceptance,30,36.57,0.8459,93.33,
+Auto-Acceptance Group 2,Auto-acceptance,30,36.47,0.8432,93.33,
+All Auto-Acceptance,Auto-acceptance,1291,,,92.02,

@@ -1,0 +1,12 @@
+contractual_function,label_id,functional_subclass,num_subrules,key_cross_category_boundary_rules
+Coordination,0,Interpretations,5,B01 (Interpretations vs. other 10 subclasses); B15 (Interpretations / Rights entitlement / Obligations)
+Coordination,1,Task descriptions,5,B02 (Task descriptions vs. Communication); B03 (Task descriptions vs. Obligations); B16 (Task descriptions / Obligations / Penalties)
+Coordination,2,Communication,6,B02; B08 (Communication vs. Adjudication); B13 (Communication vs. Environmental changes / Task changes)
+Coordination,3,Positional power,6,B04 (Positional power vs. Rights entitlement); B05 (Positional power vs. Behavior restrictions); B09 (Positional power vs. Adjudication)
+Control,4,Rights entitlement,6,B04; B06 (Rights entitlement vs. Penalties); B12 (Rights entitlement vs. Environmental changes / Task changes); B15
+Control,5,Obligations,11,B03; B07 (Obligations vs. Penalties); B10 (Obligations vs. Adjudication); B15; B16
+Control,6,Penalties,5,B06; B07; B14 (Penalties vs. Environmental changes); B16
+Control,7,Behavior restrictions,5,B05
+Control,8,Adjudication,6,B08; B09; B10
+Adaptation,9,Environmental changes,5,B11 (Environmental changes vs. Task changes); B12; B13; B14
+Adaptation,10,Task changes,6,B11; B12; B13

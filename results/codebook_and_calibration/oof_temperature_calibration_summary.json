@@ -1,0 +1,57 @@
+{
+  "applied": true,
+  "method": "oof_temperature_scaling",
+  "source": "development_oof_log_probabilities",
+  "temperature": 3.494231,
+  "dev_rows": 14222,
+  "raw_nll": 2.342164,
+  "calibrated_nll": 0.925022,
+  "raw_ece": 0.228121,
+  "calibrated_ece": 0.040274,
+  "raw_margin_ge_0999_share": 0.8409,
+  "calibrated_margin_ge_0999_share": 0.0,
+  "confidence_bands": [
+    {
+      "metric": "calibrated_top1_probability",
+      "band": "[0.00, 0.50)",
+      "dev_oof_count": 834,
+      "dev_oof_share": 0.0586,
+      "dev_oof_accuracy": 0.3417
+    },
+    {
+      "metric": "calibrated_top1_probability",
+      "band": "[0.50, 0.65)",
+      "dev_oof_count": 846,
+      "dev_oof_share": 0.0595,
+      "dev_oof_accuracy": 0.4586
+    },
+    {
+      "metric": "calibrated_top1_probability",
+      "band": "[0.65, 0.75)",
+      "dev_oof_count": 1312,
+      "dev_oof_share": 0.0923,
+      "dev_oof_accuracy": 0.6044
+    },
+    {
+      "metric": "calibrated_top1_probability",
+      "band": "[0.75, 0.80)",
+      "dev_oof_count": 2231,
+      "dev_oof_share": 0.1569,
+      "dev_oof_accuracy": 0.7539
+    },
+    {
+      "metric": "calibrated_top1_probability",
+      "band": "[0.80, 0.85)",
+      "dev_oof_count": 4553,
+      "dev_oof_share": 0.3201,
+      "dev_oof_accuracy": 0.7986
+    },
+    {
+      "metric": "calibrated_top1_probability",
+      "band": "[0.85, 0.92)",
+      "dev_oof_count": 4446,
+      "dev_oof_share": 0.3126,
+      "dev_oof_accuracy": 0.9001
+    }
+  ]
+}

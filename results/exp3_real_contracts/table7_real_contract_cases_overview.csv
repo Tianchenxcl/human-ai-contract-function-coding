@@ -1,0 +1,5 @@
+case_id,project_background_and_location,contracting_mode,standard_contract,actual_sentences,standard_sentences,modified_or_added_sentences,modified_or_added_pct,lexical_overlap_pct,lexical_overlap_n,sections_covered
+Case 1,Qatar port project,DBB,FIDIC 1999 Red Book,985,823,364,36.95,1.9,7,20/20
+Case 2,Sri Lanka port and municipal project,DB,FIDIC 1999 Yellow Book,1110,839,538,48.47,4.3,23,20/20
+Case 3,International project-financed power plant,EPC,FIDIC 1999 Silver Book,1190,745,549,46.13,0.0,0,20/20
+Case 4,Peru transport infrastructure project,DBB,FIDIC 2017 Red Book,1870,1457,891,47.65,1.6,14,21/21

@@ -1,0 +1,5 @@
+case_id,project_label,standard_contract,contracting_mode,total_sentences,modified_or_added_pct,auto_acceptance_pct,assisted_review_pct,independent_coding_pct,expert_revision_rate_assisted_pct,expert_revisions_assisted_n,assisted_review_n,candidate_hit_rate_assisted_pct,divergence_rate_independent_pct,divergences_independent_n,independent_coding_n
+Case 1,Qatar Port,FIDIC 1999 Red Book,DBB,985,36.95,53.91,44.67,1.42,62.73,276,440,93.41,64.29,9,14
+Case 2,Sri Lanka Port & Municipal,FIDIC 1999 Yellow Book,DB,1110,48.47,51.8,46.58,1.62,61.32,317,517,92.07,72.22,13,18
+Case 3,Power Plant,FIDIC 1999 Silver Book,EPC,1190,46.13,50.0,46.39,3.61,66.49,367,552,92.03,69.77,30,43
+Case 4,Peru Infrastructure,FIDIC 2017 Red Book,DBB,1870,47.65,44.55,52.62,2.83,55.69,548,984,91.97,67.92,36,53

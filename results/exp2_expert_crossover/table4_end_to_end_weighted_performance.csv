@@ -1,0 +1,4 @@
+condition,sample_size_n,accuracy_pct,cohens_kappa_pct,mean_time_s,total_expert_time_h
+Fine-tuned PLM,2844,77.04,72.34,0.0,0.0
+Manual coding (single expert),2844,90.72,88.86,39.2,30.97
+Human-AI collaboration (auto-acceptance + assisted review + independent coding),2844,94.7,93.62,17.28,13.65
